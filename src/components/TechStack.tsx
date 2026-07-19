@@ -187,9 +187,7 @@ const TechStack = () => {
           shadow-mapSize={[512, 512]}
         />
         <directionalLight position={[0, 5, -4]} intensity={2} />
-        <>
-        </>
-        {/* <Physics gravity={[0, 0, 0]}>
+        <Physics gravity={[0, 0, 0]}>
           <Pointer isActive={isActive} />
           {spheres.map((props, i) => (
             <SphereGeo
@@ -199,7 +197,7 @@ const TechStack = () => {
               isActive={isActive}
             />
           ))}
-        </Physics> */}
+        </Physics> 
         <Environment
           files="/models/char_enviorment.hdr"
           environmentIntensity={0.5}

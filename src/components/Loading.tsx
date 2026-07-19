@@ -46,10 +46,10 @@ const Loading = ({ percent }: { percent: number }) => {
     <>
       <div className="loading-header">
         <a href="/#" className="loader-title" data-cursor="disable">
-          AV
+          KT
         </a>
         <div className={`loaderGame ${clicked && "loader-out"}`}>
-          <div className="loaderGame-container">
+          <div className="loaderGame-container"> 
             <div className="loaderGame-in">
               {[...Array(27)].map((_, index) => (
                 <div className="loaderGame-line" key={index}></div>
